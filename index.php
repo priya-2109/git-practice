@@ -1,5 +1,9 @@
 <?php
 
-$name = $argv[1] ?? "AWP";
+$name = trim($argv[1] ?? "AWP");
+
+if ($name === "") {
+    $name = "AWP";
+}
 
 echo "Hello, {$name}!\n";
