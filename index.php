@@ -1,3 +1,5 @@
 <?php
-echo "Hello from PHP Git Practice!\n";
 
+$name = $argv[1] ?? "AWP";
+
+echo "Hello, {$name}!\n";
